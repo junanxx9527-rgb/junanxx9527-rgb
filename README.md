@@ -1,23 +1,43 @@
-# 你好，我是 Junan LI 👋
+# Junan Li
 
-一个用 AI 协作方式做产品的 builder —— 从想法到能跑的系统，全栈自己搭。
+**English** · [简体中文](README.zh-CN.md)
 
-## 🛠 我在做的东西
+I build local tools with AI. One question ties my recent projects together. How can the next person check an agent’s work? Start with a troubleshooting record, a private context lookup or a repaired document.
 
-| 项目 | 简介 | 技术栈 |
-|---|---|---|
-| [knowledge-platform](https://github.com/junanxx9527-rgb/knowledge-platform) | 模块化知识图谱付费平台：用户共建知识树，带押金/审核/钱包流水的完整业务闭环 | Next.js · TypeScript · FastAPI · React Flow |
-| [campus-rag-learning-assistant](https://github.com/junanxx9527-rgb/campus-rag-learning-assistant) | 校园智能学习助手：课程资料 RAG 问答 + 引用溯源 + 错题薄弱点诊断（大创项目原型） | Python · FastAPI · RAG |
-| [Pay-Questionnaire](https://github.com/junanxx9527-rgb/Pay-Questionnaire) | 面向 vibe coder 的付费问卷调查平台 | Next.js · TypeScript · Prisma |
-| [NTK](https://github.com/junanxx9527-rgb/NTK) | 校内信息中枢：只做事、不闲聊的局域精准信息传达平台 | Java 17 · Spring Boot 3 · PostgreSQL |
-| [AlphaPulse](https://github.com/junanxx9527-rgb/AlphaPulse) | AI / Web3 / 时政优质信息聚合呈现网站 | Next.js · TypeScript |
+## Install a standalone skill
 
-## 💡 我的工作方式
+[Web Dev Workflow ↗](https://www.skills.sh/junanxx9527-rgb/skill-web-dev-workflow/web-dev-workflow) · [Build Research Frontier ↗](https://www.skills.sh/junanxx9527-rgb/t-t-agent/build-research-frontier)
 
-- **AI 协作开发**：与 Claude 结对，但每次发版前自己跑通构建、端到端断言全过才提交
-- **小步快跑**：按版本号迭代（v1.4 → v2.2），每个版本解决真实的产品问题
-- **先验证，后断言**：排查问题靠证据逐步缩小范围，不靠猜
+## Tools to try first
 
-## 📫 联系我
+- **[Agent Brokerage · Agent-Browser](https://github.com/junanxx9527-rgb/Agent-Browser)** · Local MCP server for finding, reviewing and reproducing troubleshooting workflows with versioned evidence.
+- **[Keyword Engineering](https://github.com/junanxx9527-rgb/keyword-project)** · Load one private Markdown note on demand with an explicit prefix. Local context routing for coding agents.
+- **[T-T Agent](https://github.com/junanxx9527-rgb/T-T-Agent)** · Audit academic DOCX files against a rule pack, repair a copy and check it again. Includes a research evidence skill.
+- **[Web Dev Workflow](https://github.com/junanxx9527-rgb/skill-web-dev-workflow)** · A Claude Code skill that turns a web feature request into UI states, API contracts, permission checks and delivery tests.
 
-- 邮箱：junanxx9527@gmail.com
+
+## Desktop & automation
+
+- **[MDreader](https://github.com/junanxx9527-rgb/MDreader)** · A Windows Markdown editor with inline block editing, table reordering, wiki links and local save history.
+- **[LBC Timer](https://github.com/junanxx9527-rgb/LBC-Timer)** · Local Windows time tracking with separate timelines for active windows, visible apps and background computation.
+- **[Autoken](https://github.com/junanxx9527-rgb/Autoken)** · Simulate how to allocate model budgets across tasks with a local SQLite ledger, retries and reviewable outputs.
+
+
+## Robotics & learning
+
+- **[MineGuard C1](https://github.com/junanxx9527-rgb/MineGuard)** · A ROS 1 skid-steer robot for Gazebo Classic with 3D LiDAR, IMU, RGB-D and wheel odometry.
+- **[Campus RAG Learning Assistant](https://github.com/junanxx9527-rgb/campus-rag-learning-assistant)** · Ask questions about course notes, check source excerpts and review mistakes. FastAPI prototype with a key-free offline mode.
+- **[NTK · Campus Notice Hub](https://github.com/junanxx9527-rgb/NTK)** · Target campus notices by enrollment, role and organization. Prototype with approval routing, delivery preferences and receipts.
+
+
+## Web experiments
+
+- **[Knowledge Platform](https://github.com/junanxx9527-rgb/knowledge-platform)** · A collaborative knowledge graph prototype with private drafts, prerequisite links, publication review and a wallet ledger.
+- **[AlphaPulse](https://github.com/junanxx9527-rgb/AlphaPulse)** · A local dashboard for AI and Web3 feeds with event grouping, source links and optional Chinese AI briefs.
+- **[Pay-Questionnaire](https://github.com/junanxx9527-rgb/Pay-Questionnaire)** · Survey marketplace prototype with publisher budgets, responses, statistics and simulated rewards. Built with Next.js and Prisma.
+
+## Get in touch
+
+For a pilot or collaboration, tell me what you are trying to do, where the tool will run and what a useful result would look like.
+
+[junanxx9527@gmail.com](mailto:junanxx9527@gmail.com)
